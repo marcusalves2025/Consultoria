@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paladar Fino - Consultoria Gastronômica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+        
+        .font-playfair { font-family: 'Playfair Display', serif; }
+        .font-inter { font-family: 'Inter', sans-serif; }
+        
+        .gradient-gold {
+            background: linear-gradient(135deg, #f59e0b, #fbbf24);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        
+        .testimonial-slider {
+            animation: slide 15s infinite;
+        }
+        
+        @keyframes slide {
+            0%, 33% { transform: translateX(0); }
+            34%, 66% { transform: translateX(-100%); }
+            67%, 100% { transform: translateX(-200%); }
+        }
+    </style>
+</head>
+<body class="font-inter bg-white">
+    <!-- Header with Logo -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm border-b border-orange-100">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <!-- Logo SVG -->
+                    <div class="w-12 h-12 bg-gradient-to-br from-orange-400 to-amber-400 rounded-full flex items-center justify-center shadow-sm">
+                        <svg viewBox="0 0 24 24" class="w-7 h-7 text-white" fill="currentColor">
+                            <path d="M8.1 13.34l2.83-2.83L3.91 3.5c-1.56 1.56-1.56 4.09 0 5.66l4.19 4.18zm6.78-1.81c1.53.71 3.68.21 5.27-1.38 1.91-1.91 2.28-4.65.81-6.12-1.46-1.46-4.20-1.10-6.12.81-1.59 1.59-2.09 3.74-1.38 5.27L3.7 19.87l1.41 1.41L12 14.41l6.88 6.88 1.41-1.41-6.88-6.88 1.37-1.37z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="font-playfair text-xl font-bold text-gray-700">Paladar Fino</h1>
+                        <p class="text-xs text-gray-500">Consultoria Gastronômica</p>
+                    </div>
+                </div>
+                
+                <!-- Contact Button -->
+                <a href="https://wa.me/5561981680641" class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full text-sm font-semibold transition-all duration-300 hidden sm:flex items-center shadow-sm">
+                    <i class="fab fa-whatsapp mr-2"></i>Contato
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-orange-50 via-yellow-50 to-amber-50 min-h-screen flex items-center justify-center text-gray-700 relative pt-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="font-playfair text-5xl md:text-7xl font-bold mb-6 leading-tight text-gray-800">
+                Paladar Fino
+                <span class="block text-3xl md:text-4xl text-orange-600 mt-2">Consultoria Gastronômica</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-4xl mx-auto leading-relaxed text-gray-600">
+                Criação de cardápios exclusivos, dicas de receitas e estratégias de planejamento para encantar clientes.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/5561981680641" class="bg-green-500 hover:bg-green-600 px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 transform hover:scale-105 text-white shadow-lg">
+                    <i class="fab fa-whatsapp mr-2"></i>Fale no WhatsApp
+                </a>
+                <a href="#contato" class="bg-gradient-to-r from-orange-400 to-amber-400 text-white px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg">
+                    Agende uma Consultoria
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre a Consultoria -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold text-gray-700 mb-8">
+                    Sobre Nossa Consultoria
+                </h2>
+                <p class="text-lg text-gray-600 mb-12 leading-relaxed">
+                    Nossa missão é auxiliar restaurantes, chefs e empreendedores gastronômicos a criarem experiências memoráveis que conquistam e fidelizam clientes através da excelência culinária.
+                </p>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-orange-50 p-6 rounded-xl shadow-sm card-hover border border-orange-100">
+                        <div class="text-orange-500 text-3xl mb-4">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2 text-gray-700">Criação de Cardápios</h3>
+                        <p class="text-gray-600">Desenvolvimento e otimização personalizada</p>
+                    </div>
+                    
+                    <div class="bg-amber-50 p-6 rounded-xl shadow-sm card-hover border border-amber-100">
+                        <div class="text-amber-500 text-3xl mb-4">
+                            <i class="fas fa-chef-hat"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2 text-gray-700">Receitas Exclusivas</h3>
+                        <p class="text-gray-600">Sugestões testadas e aprovadas</p>
+                    </div>
+                    
+                    <div class="bg-yellow-50 p-6 rounded-xl shadow-sm card-hover border border-yellow-100">
+                        <div class="text-yellow-600 text-3xl mb-4">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2 text-gray-700">Planejamento Estratégico</h3>
+                        <p class="text-gray-600">Organização de processos e custos</p>
+                    </div>
+                    
+                    <div class="bg-orange-50 p-6 rounded-xl shadow-sm card-hover border border-orange-100">
+                        <div class="text-orange-500 text-3xl mb-4">
+                            <i class="fas fa-wine-glass"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2 text-gray-700">Harmonizações</h3>
+                        <p class="text-gray-600">Dicas exclusivas de combinações</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços em Destaque -->
+    <section class="py-20 bg-gradient-to-br from-orange-50 to-amber-50">
+        <div class="container mx-auto px-6">
+            <h2 class="font-playfair text-4xl md:text-5xl font-bold text-center text-gray-700 mb-16">
+                Serviços em Destaque
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center card-hover bg-white p-8 rounded-xl shadow-sm border border-orange-100">
+                    <div class="bg-gradient-to-br from-orange-400 to-amber-400 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <i class="fas fa-palette text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-4 text-gray-700">Cardápios Criativos</h3>
+                    <p class="text-gray-600">Personalização completa para cada estilo de negócio e público-alvo</p>
+                </div>
+                
+                <div class="text-center card-hover bg-white p-8 rounded-xl shadow-sm border border-orange-100">
+                    <div class="bg-gradient-to-br from-orange-400 to-amber-400 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <i class="fas fa-star text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-4 text-gray-700">Receitas Exclusivas</h3>
+                    <p class="text-gray-600">Sugestões únicas, testadas e aprovadas por especialistas</p>
+                </div>
+                
+                <div class="text-center card-hover bg-white p-8 rounded-xl shadow-sm border border-orange-100">
+                    <div class="bg-gradient-to-br from-orange-400 to-amber-400 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <i class="fas fa-chess text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-4 text-gray-700">Planejamento Estratégico</h3>
+                    <p class="text-gray-600">Organização eficiente de processos e otimização de custos</p>
+                </div>
+                
+                <div class="text-center card-hover bg-white p-8 rounded-xl shadow-sm border border-orange-100">
+                    <div class="bg-gradient-to-br from-orange-400 to-amber-400 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm">
+                        <i class="fas fa-heart text-2xl text-white"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-4 text-gray-700">Experiência do Cliente</h3>
+                    <p class="text-gray-600">Estratégias para encantar e fidelizar seus clientes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="py-20 bg-gradient-to-r from-orange-100 to-amber-100">
+        <div class="container mx-auto px-6">
+            <h2 class="font-playfair text-4xl md:text-5xl font-bold text-center text-gray-700 mb-16">
+                Benefícios Exclusivos
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm border border-green-100">
+                        <i class="fas fa-dollar-sign text-3xl text-green-500"></i>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-4 text-gray-700">Mais Lucro</h3>
+                    <p class="text-gray-600">Cardápios otimizados que aumentam sua margem de lucro</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm border border-blue-100">
+                        <i class="fas fa-piggy-bank text-3xl text-blue-500"></i>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-4 text-gray-700">Economia</h3>
+                    <p class="text-gray-600">Planejamento inteligente de insumos e redução de desperdícios</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm border border-yellow-100">
+                        <i class="fas fa-trophy text-3xl text-yellow-500"></i>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-4 text-gray-700">Diferenciação</h3>
+                    <p class="text-gray-600">Destaque-se da concorrência com propostas únicas</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm border border-red-100">
+                        <i class="fas fa-smile text-3xl text-red-500"></i>
+                    </div>
+                    <h3 class="font-semibold text-xl mb-4 text-gray-700">Experiência</h3>
+                    <p class="text-gray-600">Momentos inesquecíveis que fidelizam clientes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="py-20 bg-white overflow-hidden">
+        <div class="container mx-auto px-6">
+            <h2 class="font-playfair text-4xl md:text-5xl font-bold text-center mb-16 text-gray-700">
+                O Que Nossos Clientes Dizem
+            </h2>
+            
+            <div class="relative">
+                <div class="flex testimonial-slider" style="width: 300%;">
+                    <div class="w-1/3 px-4">
+                        <div class="bg-gradient-to-br from-orange-50 to-amber-50 border border-orange-100 p-8 rounded-xl text-center max-w-md mx-auto shadow-sm">
+                            <div class="text-orange-500 text-3xl mb-4">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p class="text-lg mb-6 text-gray-700">"A Paladar Fino transformou completamente nosso restaurante. O novo cardápio aumentou nossas vendas em 40%!"</p>
+                            <div class="font-semibold text-gray-700">Chef Marina Silva</div>
+                            <div class="text-sm text-gray-500">Restaurante Sabores do Mar</div>
+                        </div>
+                    </div>
+                    
+                    <div class="w-1/3 px-4">
+                        <div class="bg-gradient-to-br from-orange-50 to-amber-50 border border-orange-100 p-8 rounded-xl text-center max-w-md mx-auto shadow-sm">
+                            <div class="text-orange-500 text-3xl mb-4">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p class="text-lg mb-6 text-gray-700">"Consultoria excepcional! As receitas exclusivas fizeram nosso bistrô se destacar na região."</p>
+                            <div class="font-semibold text-gray-700">Carlos Mendes</div>
+                            <div class="text-sm text-gray-500">Bistrô Gourmet</div>
+                        </div>
+                    </div>
+                    
+                    <div class="w-1/3 px-4">
+                        <div class="bg-gradient-to-br from-orange-50 to-amber-50 border border-orange-100 p-8 rounded-xl text-center max-w-md mx-auto shadow-sm">
+                            <div class="text-orange-500 text-3xl mb-4">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p class="text-lg mb-6 text-gray-700">"Profissionalismo e criatividade únicos. Nossos clientes sempre elogiam os novos pratos!"</p>
+                            <div class="font-semibold text-gray-700">Ana Rodrigues</div>
+                            <div class="text-sm text-gray-500">Café & Cia</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chamada Final -->
+    <section class="py-20 bg-gradient-to-br from-gray-600 to-gray-700 text-white" id="contato">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="font-playfair text-4xl md:text-5xl font-bold mb-8">
+                Transforme Sua Cozinha em um Espetáculo de Sabores
+            </h2>
+            <p class="text-xl mb-12 max-w-3xl mx-auto text-gray-100">
+                Vamos criar juntos o seu sucesso gastronômico! Nossa expertise está pronta para elevar seu negócio a um novo patamar.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="https://wa.me/5561981680641?text=Olá! Gostaria de saber mais sobre a consultoria gastronômica da Paladar Fino." class="bg-green-500 hover:bg-green-600 px-10 py-4 rounded-full text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg">
+                    <i class="fab fa-whatsapp mr-2"></i>Fale Agora no WhatsApp
+                </a>
+                <a href="mailto:marcuswylliam@gmail.com?subject=Solicitação de Orçamento - Paladar Fino&body=Olá! Gostaria de solicitar um orçamento para consultoria gastronômica." class="bg-gradient-to-r from-orange-400 to-amber-400 text-white px-10 py-4 rounded-full text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg">
+                    <i class="fas fa-envelope mr-2"></i>Solicite seu Orçamento
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-100 text-gray-600 py-12 border-t border-gray-200">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-playfair text-2xl font-bold mb-4 text-orange-500">Paladar Fino</h3>
+                    <p class="text-gray-500">Consultoria gastronômica especializada em criar experiências culinárias memoráveis.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-lg mb-4 text-gray-700">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-500 hover:text-orange-500 transition-colors">Sobre</a></li>
+                        <li><a href="#" class="text-gray-500 hover:text-orange-500 transition-colors">Serviços</a></li>
+                        <li><a href="#contato" class="text-gray-500 hover:text-orange-500 transition-colors">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-lg mb-4 text-gray-700">Contatos</h4>
+                    <div class="space-y-2">
+                        <p class="text-gray-500">
+                            <i class="fab fa-whatsapp mr-2"></i>
+                            <a href="https://wa.me/5561981680641" class="hover:text-orange-500 transition-colors">(61) 98168-0641</a>
+                        </p>
+                        <p class="text-gray-500">
+                            <i class="fas fa-envelope mr-2"></i>
+                            <a href="mailto:marcuswylliam@gmail.com" class="hover:text-orange-500 transition-colors">marcuswylliam@gmail.com</a>
+                        </p>
+                        <p class="text-gray-500">
+                            <i class="fab fa-instagram mr-2"></i>
+                            <a href="#" class="hover:text-orange-500 transition-colors">@paladarfino</a>
+                        </p>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-lg mb-4 text-gray-700">Redes Sociais</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-500 hover:text-orange-500 transition-colors text-xl">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-orange-500 transition-colors text-xl">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://wa.me/5561981680641" class="text-gray-500 hover:text-orange-500 transition-colors text-xl">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-200 mt-8 pt-8 text-center">
+                <p class="text-gray-500">© 2024 Paladar Fino - Consultoria Gastronômica. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling para links internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animação de entrada dos cards
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Aplicar animação aos cards
+        document.querySelectorAll('.card-hover').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97b08dd3653df1c7',t:'MTc1NzE4ODg0MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
